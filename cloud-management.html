@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Management | Extreme Networks Official Store | Amazon.com</title>
+    <meta name="description" content="Shop ExtremeCloud IQ, Platform ONE, and cloud management solutions from Extreme Networks on Amazon. AI-powered network management, automation, and CoPilot digital advisor.">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="images/solutions/cloud-management.png" as="image">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" as="style">
+
+    <!-- Google Fonts — DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/brand/extreme-logo.svg" type="image/svg+xml">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ================================================================
+         SVG DEFS — Star rating gradients
+         ================================================================ -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+        <defs>
+            <linearGradient id="star-half-gradient">
+                <stop offset="50%" stop-color="#FFA41C"/>
+                <stop offset="50%" stop-color="#D5D9D9"/>
+            </linearGradient>
+        </defs>
+        <symbol id="icon-star-full" viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#FFA41C"/>
+        </symbol>
+        <symbol id="icon-star-half" viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#D5D9D9"/>
+            <path d="M12 2v15.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#FFA41C"/>
+        </symbol>
+        <symbol id="icon-star-empty" viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#D5D9D9"/>
+        </symbol>
+        <symbol id="icon-cart" viewBox="0 0 24 24">
+            <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.16 14.26l.04-.12.96-1.74h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.07 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </symbol>
+    </svg>
+
+    <!-- ================================================================
+         AMAZON HEADER
+         ================================================================ -->
+    <!-- Amazon Header Bar -->
+    <header class="amazon-header" role="banner">
+        <div class="amazon-header__top">
+            <div class="amazon-header__container">
+                <a href="#" class="amazon-header__logo" aria-label="Amazon Home">
+                    <img loading="lazy" src="logos/amazon-logo-white.svg" alt="Amazon" class="amazon-logo-svg" width="108" height="33">
+                </a>
+
+                <div class="amazon-header__deliver">
+                    <span class="amazon-header__deliver-label">Deliver to</span>
+                    <span class="amazon-header__deliver-location">New York 10001</span>
+                </div>
+
+                <div class="amazon-header__search" role="search">
+                    <select class="amazon-header__search-category" aria-label="Search category">
+                        <option>All Departments</option>
+                        <option>Electronics</option>
+                        <option>Computers</option>
+                        <option>Office Products</option>
+                    </select>
+                    <input type="text" class="amazon-header__search-input" placeholder="Search Amazon" aria-label="Search">
+                    <button class="amazon-header__search-btn" aria-label="Search Amazon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                            <path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="amazon-header__nav-right">
+                    <a href="#" class="amazon-header__nav-item" aria-label="Choose language: English">
+                        <span class="amazon-header__nav-label">EN</span>
+                    </a>
+                    <a href="#" class="amazon-header__nav-item" aria-label="Hello, Sign in. Account and Lists">
+                        <span class="amazon-header__nav-top">Hello, Sign in</span>
+                        <span class="amazon-header__nav-bottom">Account & Lists</span>
+                    </a>
+                    <a href="#" class="amazon-header__nav-item" aria-label="Returns and Orders">
+                        <span class="amazon-header__nav-top">Returns</span>
+                        <span class="amazon-header__nav-bottom">& Orders</span>
+                    </a>
+                    <a href="#" class="amazon-header__cart" aria-label="Shopping cart, 0 items">
+                        <svg width="40" height="32" viewBox="0 0 40 32" aria-hidden="true" focusable="false">
+                            <path d="M30 24c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3zm-18 0c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3zm-.5-18L14 18h17l4-12H11.5zM31 20H13l-1-3H8l-3-9H2V6h5l8 18h16v-4z" fill="currentColor"/>
+                        </svg>
+                        <span class="amazon-header__cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="amazon-header__subnav" aria-label="Amazon departments">
+            <div class="amazon-header__container">
+                <a href="#" class="amazon-subnav__item amazon-subnav__item--menu">All</a>
+                <a href="#" class="amazon-subnav__item">Amazon Haul</a>
+                <a href="#" class="amazon-subnav__item">Medical Care</a>
+                <a href="#" class="amazon-subnav__item">Best Sellers</a>
+                <a href="#" class="amazon-subnav__item">Prime</a>
+                <a href="#" class="amazon-subnav__item">New Releases</a>
+                <a href="#" class="amazon-subnav__item">Music</a>
+                <a href="#" class="amazon-subnav__item">Today's Deals</a>
+                <a href="#" class="amazon-subnav__item">Customer Service</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================================================================
+         BRAND HEADER — Extreme Networks
+         ================================================================ -->
+    <div class="brand-header" role="banner">
+        <div class="brand-header__container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="brand-header__logo" aria-label="Extreme Networks Home">
+                <img src="images/brand/extreme-logo.svg" alt="Extreme Networks" width="180" height="36" loading="eager">
+            </a>
+
+            <!-- Brand Navigation -->
+            <nav class="brand-header__nav" aria-label="Brand navigation">
+                <div class="brand-nav" role="tablist">
+                    <a href="index.html" class="brand-nav__tab" data-section="home" role="tab" aria-selected="false" tabindex="-1">HOME</a>
+
+                    <!-- Products Dropdown -->
+                    <div class="brand-nav__dropdown">
+                        <a href="index.html#products" class="brand-nav__tab" data-section="products" role="tab" aria-selected="false" tabindex="-1" aria-haspopup="true" aria-expanded="false">
+                            PRODUCTS
+                            <span class="brand-nav__caret"></span>
+                        </a>
+                        <div class="brand-nav__dropdown-menu" role="menu">
+                            <a href="wireless-access.html" class="brand-nav__dropdown-item" role="menuitem">Wireless Access Points</a>
+                            <a href="switches.html" class="brand-nav__dropdown-item" role="menuitem">Network Switches</a>
+                            <a href="routers.html" class="brand-nav__dropdown-item" role="menuitem">Routers &amp; SD-WAN</a>
+                            <a href="network-security.html" class="brand-nav__dropdown-item" role="menuitem">Network Security</a>
+                        </div>
+                    </div>
+
+                    <!-- Solutions Dropdown -->
+                    <div class="brand-nav__dropdown">
+                        <a href="index.html#solutions" class="brand-nav__tab" data-section="solutions" role="tab" aria-selected="false" tabindex="-1" aria-haspopup="true" aria-expanded="false">
+                            SOLUTIONS
+                            <span class="brand-nav__caret"></span>
+                        </a>
+                        <div class="brand-nav__dropdown-menu" role="menu">
+                            <a href="cloud-management.html" class="brand-nav__dropdown-item" role="menuitem">Cloud Management</a>
+                            <a href="network-fabric.html" class="brand-nav__dropdown-item" role="menuitem">Network Fabric</a>
+                            <a href="wired-access.html" class="brand-nav__dropdown-item" role="menuitem">Wired Access</a>
+                            <a href="wireless-solutions.html" class="brand-nav__dropdown-item" role="menuitem">Wireless Solutions</a>
+                        </div>
+                    </div>
+
+                    <a href="cloud-management.html" class="brand-nav__tab brand-nav__tab--active" data-section="cloud-management" role="tab" aria-selected="true" tabindex="0">CLOUD MANAGEMENT</a>
+                    <a href="index.html#industries" class="brand-nav__tab" data-section="industries" role="tab" aria-selected="false" tabindex="-1">INDUSTRIES</a>
+                    <a href="index.html#resources" class="brand-nav__tab" data-section="resources" role="tab" aria-selected="false" tabindex="-1">RESOURCES</a>
+                    <a href="index.html#support" class="brand-nav__tab" data-section="support" role="tab" aria-selected="false" tabindex="-1">SUPPORT</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- ================================================================
+         BREADCRUMB
+         ================================================================ -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="breadcrumb__container">
+            <ol class="breadcrumb__list">
+                <li class="breadcrumb__item">
+                    <a href="#" class="breadcrumb__link">Home</a>
+                    <span class="breadcrumb__separator" aria-hidden="true">&#8250;</span>
+                </li>
+                <li class="breadcrumb__item">
+                    <a href="#" class="breadcrumb__link">Electronics</a>
+                    <span class="breadcrumb__separator" aria-hidden="true">&#8250;</span>
+                </li>
+                <li class="breadcrumb__item">
+                    <a href="#" class="breadcrumb__link">Networking Products</a>
+                    <span class="breadcrumb__separator" aria-hidden="true">&#8250;</span>
+                </li>
+                <li class="breadcrumb__item">
+                    <a href="index.html" class="breadcrumb__link">Extreme Networks</a>
+                    <span class="breadcrumb__separator" aria-hidden="true">&#8250;</span>
+                </li>
+                <li class="breadcrumb__item">
+                    <span class="breadcrumb__current" aria-current="page">Cloud Management</span>
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- ================================================================
+         CATEGORY BANNER
+         ================================================================ -->
+    <section class="category-banner" data-section="cloud-management">
+        <div class="category-banner__container">
+            <div class="category-banner__content">
+                <h1 class="category-banner__title">CLOUD MANAGEMENT</h1>
+                <p class="category-banner__subtitle">ExtremeCloud IQ and Platform ONE deliver unified full-stack management with AI/ML-powered insights, automation, and CoPilot digital advisor for your entire wired and wireless infrastructure.</p>
+            </div>
+            <div class="category-banner__image">
+                <img src="images/solutions/cloud-management.png" alt="Extreme Networks Cloud Management - ExtremeCloud IQ Platform" width="360" height="240" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 1: ExtremeCloud IQ
+         ================================================================ -->
+    <section class="featured-products" id="extremecloud-iq" data-section="extremecloud-iq">
+        <div class="featured-products__container">
+            <div class="featured-products__header">
+                <div class="featured-products__category">EXTREMECLOUD IQ</div>
+                <h2 class="featured-products__title">Cloud-Native Management Platform</h2>
+                <div class="featured-products__divider"></div>
+            </div>
+
+            <div class="product-grid" id="cloud-products">
+
+                <!-- Product 1: ExtremeCloud IQ Pilot License -->
+                <div class="product-card">
+                    <span class="product-card__badge product-card__badge--bestseller">Best Seller</span>
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ Pilot License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ Pilot License - Per Device Annual Subscription</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.8 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(234)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$150.00</span>
+                        <span class="product-card__price-unit">/device/year</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: ExtremeCloud IQ Navigator License -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ Navigator License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ Navigator License - Per Device Annual Subscription</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.7 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(156)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$250.00</span>
+                        <span class="product-card__price-unit">/device/year</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3: ExtremeCloud IQ CoPilot -->
+                <div class="product-card">
+                    <span class="product-card__badge product-card__badge--new">New</span>
+                    <div class="product-card__image">
+                        <img src="images/solutions/platform-one.png" alt="ExtremeCloud IQ CoPilot" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ CoPilot - AI-Powered Network Advisor</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.9 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(89)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$200.00</span>
+                        <span class="product-card__price-unit">/device/year</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4: ExtremeCloud IQ Essentials -->
+                <div class="product-card product-card--extra">
+                    <span class="product-card__badge product-card__badge--choice">Amazon's Choice</span>
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ Essentials" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ Essentials - Basic Cloud Management</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.6 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(312)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$75.00</span>
+                        <span class="product-card__price-unit">/device/year</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- See More Button -->
+            <button class="btn btn--see-more" id="cloud-see-more" aria-expanded="false" aria-controls="cloud-products">See more products</button>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 2: ExtremeCloud IQ-Controller
+         ================================================================ -->
+    <section class="featured-products" id="iq-controller" data-section="iq-controller">
+        <div class="featured-products__container">
+            <div class="featured-products__header">
+                <div class="featured-products__category">EXTREMECLOUD IQ-CONTROLLER</div>
+                <h2 class="featured-products__title">On-Premises Management</h2>
+                <div class="featured-products__divider"></div>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1: IQ-Controller Virtual Appliance -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ-Controller Virtual Appliance License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ-Controller - Virtual Appliance License</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.7 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(67)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$4,999.00</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: IQ-Controller Hardware -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ-Controller Hardware Appliance" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ-Controller - Hardware Appliance</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.6 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(43)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$8,999.00</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 3: ExtremeCloud IQ-Site Engine
+         ================================================================ -->
+    <section class="featured-products" id="iq-site-engine" data-section="iq-site-engine">
+        <div class="featured-products__container">
+            <div class="featured-products__header">
+                <div class="featured-products__category">EXTREMECLOUD IQ-SITE ENGINE</div>
+                <h2 class="featured-products__title">Network Analytics &amp; Automation</h2>
+                <div class="featured-products__divider"></div>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1: Site Engine Base License -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ-Site Engine Base License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ-Site Engine - Base License</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.7 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(54)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$6,999.00</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Site Engine Advanced License -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/cloud-management.png" alt="ExtremeCloud IQ-Site Engine Advanced Analytics License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">ExtremeCloud IQ-Site Engine - Advanced Analytics License</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.8 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(32)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span class="product-card__price-current">$12,999.00</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 4: Extreme Platform ONE
+         ================================================================ -->
+    <section class="featured-products" id="platform-one" data-section="platform-one">
+        <div class="featured-products__container">
+            <div class="featured-products__header">
+                <div class="featured-products__category">EXTREME PLATFORM ONE</div>
+                <h2 class="featured-products__title">Unified AI Networking Platform</h2>
+                <div class="featured-products__divider"></div>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1: Platform ONE Enterprise -->
+                <div class="product-card">
+                    <span class="product-card__badge product-card__badge--new">New</span>
+                    <div class="product-card__image">
+                        <img src="images/solutions/platform-one.png" alt="Extreme Platform ONE Enterprise Subscription" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">Extreme Platform ONE - Enterprise Subscription</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.9 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(28)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span style="font-size:16px;color:var(--color-text-secondary);font-weight:600;">Contact Sales</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Platform ONE Standard -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/platform-one.png" alt="Extreme Platform ONE Standard Subscription" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">Extreme Platform ONE - Standard Subscription</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.8 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(45)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span style="font-size:16px;color:var(--color-text-secondary);font-weight:600;">Contact Sales</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Platform ONE Fabric License -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="images/solutions/network-fabric.png" alt="Extreme Platform ONE Fabric Automation License" loading="lazy" width="240" height="240">
+                    </div>
+                    <h3 class="product-card__title">
+                        <a href="#">Extreme Platform ONE - Fabric Automation License</a>
+                    </h3>
+                    <div class="product-card__rating">
+                        <div class="product-card__stars" aria-label="4.7 out of 5 stars">
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-full"/></svg>
+                            <svg><use href="#icon-star-half"/></svg>
+                        </div>
+                        <a href="#" class="product-card__stars-count">(19)</a>
+                    </div>
+                    <div class="product-card__price">
+                        <span style="font-size:16px;color:var(--color-text-secondary);font-weight:600;">Contact Sales</span>
+                    </div>
+                    <div class="product-card__stock">In Stock</div>
+                    <div class="product-card__action">
+                        <button class="btn btn--amazon">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT CTA
+         ================================================================ -->
+    <section class="contact-cta">
+        <div class="contact-cta__container">
+            <h2 class="contact-cta__title">Ready to Transform Your Network Management?</h2>
+            <p class="contact-cta__text">Connect with our cloud management specialists to design a tailored ExtremeCloud IQ or Platform ONE solution for your organization. Get expert guidance on licensing, deployment, and migration.</p>
+            <div class="contact-cta__actions">
+                <a href="#" class="btn btn--gradient">Contact Sales</a>
+                <a href="#" class="btn btn--outline-light">Request a Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer class="footer">
+        <!-- Back to Top -->
+        <div class="footer__back-to-top">
+            <a href="#" class="footer__back-to-top-link">Back to top</a>
+        </div>
+
+        <!-- Footer Main -->
+        <div class="footer__main">
+            <div class="footer__container">
+                <div class="footer__grid">
+
+                    <!-- Column 1: Industry Solutions -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Industry Solutions</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">Federal Government</a></li>
+                            <li><a href="#" class="footer__link">Financial Services</a></li>
+                            <li><a href="#" class="footer__link">Healthcare</a></li>
+                            <li><a href="#" class="footer__link">Higher Education</a></li>
+                            <li><a href="#" class="footer__link">Hospitality</a></li>
+                            <li><a href="#" class="footer__link">K-12 Education</a></li>
+                            <li><a href="#" class="footer__link">Manufacturing</a></li>
+                            <li><a href="#" class="footer__link">Retail</a></li>
+                            <li><a href="#" class="footer__link">State &amp; Local Government</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Products & Solutions -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Products &amp; Solutions</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">Extreme Platform ONE</a></li>
+                            <li><a href="cloud-management.html" class="footer__link">Cloud Management</a></li>
+                            <li><a href="#" class="footer__link">Network Fabric</a></li>
+                            <li><a href="#" class="footer__link">Wired Access</a></li>
+                            <li><a href="#" class="footer__link">Wireless Access</a></li>
+                            <li><a href="#" class="footer__link">Network Security</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Log In -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Log In</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">ExtremeCloud IQ</a></li>
+                            <li><a href="#" class="footer__link">Support Portal</a></li>
+                            <li><a href="#" class="footer__link">Partner Portal</a></li>
+                            <li><a href="#" class="footer__link">Extreme Developer Center</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Resources -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">Resources</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">Blogs</a></li>
+                            <li><a href="#" class="footer__link">Newsroom</a></li>
+                            <li><a href="#" class="footer__link">Events</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 5: About -->
+                    <div class="footer__column">
+                        <h3 class="footer__column-title">About</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">Awards</a></li>
+                            <li><a href="#" class="footer__link">About Extreme Networks</a></li>
+                            <li><a href="#" class="footer__link">Accessibility Policy</a></li>
+                            <li><a href="#" class="footer__link">Investor Relations</a></li>
+                            <li><a href="#" class="footer__link">Careers</a></li>
+                            <li><a href="#" class="footer__link">Contact Extreme Team</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer__bottom">
+            <div class="footer__bottom-container">
+                <img src="images/brand/extreme-logo-white.png" alt="Extreme Networks" class="footer__brand-logo" width="120" height="28" loading="lazy">
+                <span class="footer__copyright">&copy; 2026 Extreme Networks, Inc.</span>
+                <div class="footer__legal-links">
+                    <a href="#" class="footer__legal-link">Legal</a>
+                    <a href="#" class="footer__legal-link">Privacy and Cookies Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

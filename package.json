@@ -1,0 +1,19 @@
+{
+  "name": "extreme-networks-amazon-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extreme Networks Amazon Storefront landing page",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "serve . -l ${PORT:-3000}",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
